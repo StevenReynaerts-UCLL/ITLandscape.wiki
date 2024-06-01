@@ -1,4 +1,5 @@
 # Inleiding tot Drupal
+![](http://logos-download.com/wp-content/uploads/2016/10/Drupal_logo.png)
 ## Waarom heb ik Drupal gekozen?
 Drupal is een krachtig en flexibel Content Management System (CMS) dat geschikt is voor complexe en dynamische websites. Het biedt uitgebreide functionaliteiten en kan eenvoudig worden aangepast aan de behoeften van verschillende projecten. Enkele redenen waarom Drupal mijn keuze is:
 
@@ -17,7 +18,8 @@ Drupal is een krachtig en flexibel Content Management System (CMS) dat geschikt 
 ## Stapsgewijze instructies voor het opstarten van Drupal via Docker:
 
 1. Install Docker:
-Zorg ervoor dat Docker is geïnstalleerd op je systeem. Je kunt Docker downloaden en installeren via de officiële Docker-website.
+
+Zorg ervoor dat Docker is geïnstalleerd op je systeem. Je kunt Docker downloaden en installeren via de [de officiële Docker-website](https://docs.docker.com/engine/install/).
 
 2. Docker Compose-bestand:
 
@@ -47,38 +49,40 @@ Maak een docker-compose.yml bestand met de volgende inhoud:
        db-data:
 
 
-Start Docker Compose:
+3. Start Docker Compose:
+
 Open een terminal in de map waar je het docker-compose.yml bestand hebt opgeslagen en voer het volgende commando uit:
 
-sh
-Code kopiëren
-docker-compose up -d
-Toegang tot Drupal:
+`docker-compose up -d`
+
+4. Toegang tot Drupal:
+
 Nadat de containers zijn gestart, kun je de Drupal-setup bereiken via http://localhost:8080 in je webbrowser. Volg de installatie-instructies op het scherm om Drupal te configureren.
 
-Hulpbronnen bij problemen:
+## Hulpbronnen bij problemen:
 
-Drupal Community Forums
-Drupal Slack
-[Stack Overflow Drupal Tag](https://stackoverflow.com/questions/tagged/drupal)
-Docker Documentation
-Jouw CV Pagina
-Stappen om jouw CV pagina te maken:
+* [Drupal Community Forums](https://www.drupal.org/forum)
+* [Stack Overflow Drupal Tag](https://stackoverflow.com/questions/tagged/drupal)
 
-Aanmelden bij Drupal:
+# Jouw CV Pagina
+## Stappen om jouw CV pagina te maken:
+
+1. Aanmelden bij Drupal:
+
 Meld je aan bij je Drupal site via http://localhost:8080/user/login.
 
-Content Type aanmaken:
+2. Content Type aanmaken:
+
 Ga naar Structure > Content types > Add content type en creëer een nieuw content type genaamd "CV".
 
+3. Velden toevoegen:
 
-Velden toevoegen:
 Voeg relevante velden toe zoals naam, e-mail, werkervaring, opleiding, enz.
 
+4. Content toevoegen:
 
-Content toevoegen:
 Ga naar Content > Add content > CV en vul de velden in met jouw gegevens.
 
+5. Weergave aanpassen:
 
-Weergave aanpassen:
 Pas de weergave aan zodat jouw CV er netjes uitziet. Ga naar Structure > Content types > Manage display en stel de veldweergave in.
