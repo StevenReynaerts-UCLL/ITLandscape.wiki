@@ -45,6 +45,7 @@ Docker Hub: Een openbare register voor het delen en distribueren van Docker-imag
 1. Update je pakketlijst en installeer vereiste pakketten:
 
 `sudo apt update`
+
 `sudo apt install apt-transport-https ca-certificates curl software-properties-common`
 
 2. Voeg de officiële Docker GPG sleutel toe:
@@ -58,6 +59,7 @@ Docker Hub: Een openbare register voor het delen en distribueren van Docker-imag
 4. Installeer Docker:
 
 `sudo apt update`
+
 `sudo apt install docker-ce`
 
 5. Controleer de installatie:
