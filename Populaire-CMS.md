@@ -20,6 +20,7 @@ Drupal is een krachtig en flexibel Content Management System (CMS) dat geschikt 
 Zorg ervoor dat Docker is geïnstalleerd op je systeem. Je kunt Docker downloaden en installeren via de officiële Docker-website.
 
 2. Docker Compose-bestand:
+
 Maak een docker-compose.yml bestand met de volgende inhoud:
 
      version: '3.1'
