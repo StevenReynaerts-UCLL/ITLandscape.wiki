@@ -71,6 +71,8 @@ Nadat de containers zijn gestart, kun je de Drupal-setup bereiken via http://loc
 
 Meld je aan bij je Drupal site via http://localhost:8080/user/login.
 
+![image](https://github.com/StevenReynaerts-UCLL/ITLandscape/assets/113979968/059072d4-079e-4803-9351-8c803f7f7cff)
+
 2. Content Type aanmaken:
 
 Ga naar Structure > Content types > Add content type en creëer een nieuw content type genaamd "CV".
