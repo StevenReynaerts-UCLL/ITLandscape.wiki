@@ -6,7 +6,7 @@ Drupal is een krachtig en flexibel Content Management System (CMS) dat geschikt 
 * Flexibiliteit: Drupal kan worden gebruikt voor eenvoudige blogs tot complexe bedrijfswebsites.
 * Gemeenschap en ondersteuning: Een grote en actieve gemeenschap biedt uitgebreide ondersteuning en gedeelde modules.
 * Beveiliging: Drupal heeft robuuste beveiligingsmaatregelen en een toegewijd beveiligingsteam.
-* Schalbaarheid: Het kan gemakkelijk opschalen van kleine websites naar grote ondernemingen.
+* Schaalbaarheid: Het kan gemakkelijk opschalen van kleine websites naar grote ondernemingen.
 
 ## Belangrijkste concepten van Drupal:
 
