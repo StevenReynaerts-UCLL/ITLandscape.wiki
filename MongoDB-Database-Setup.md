@@ -11,7 +11,7 @@ Maak een nieuwe directory voor je project en navigeer er naartoe:
     mkdir my-mongo-project
     cd my-mongo-project
 
-# 3. docker-compose.yml bestand maken
+# 3. Docker-compose.yml bestand maken
 
 Maak een docker-compose.yml bestand in de root van je projectdirectory met de volgende inhoud:
 
