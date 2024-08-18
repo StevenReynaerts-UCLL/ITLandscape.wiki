@@ -1,15 +1,16 @@
-# 1. Installeer Docker
+# Basis docker imagine maken
+## # 1. Installeer Docker
 
 Zorg ervoor dat Docker op je systeem is geïnstalleerd. Als dat nog niet het geval is, kun je Docker installeren via de officiële Docker-website of via de pakketbeheerder van je besturingssysteem.
 
-# 2. Maak een nieuw projectdirectory
+## # 2. Maak een nieuw projectdirectory
 
 Maak een nieuwe map aan waarin je Docker-bestanden en de benodigde configuratie plaatst. Bijvoorbeeld:
 
     mkdir my-docker-project
     cd my-docker-project
 
-# 3. Maak een Dockerfile
+## # 3. Maak een Dockerfile
 
 In de projectdirectory maak je een bestand genaamd Dockerfile. Dit bestand bevat de instructies die Docker gebruikt om het image te bouwen. Een eenvoudig voorbeeld van een Dockerfile:
 
@@ -33,11 +34,11 @@ In de projectdirectory maak je een bestand genaamd Dockerfile. Dit bestand bevat
     # Stap 6: Een commando uitvoeren als de container start (optioneel)
     CMD ["bash"]
 
-# 4. Maak eventuele aanvullende bestanden
+## # 4. Maak eventuele aanvullende bestanden
 
 Voeg andere benodigde bestanden toe aan je projectdirectory, zoals scripts, configuratiebestanden, enz.
 
-# 5. Bouw het Docker-image
+## # 5. Bouw het Docker-image
 
 In de directory met je Dockerfile, voer het volgende commando uit om het image te bouwen:
 
@@ -45,13 +46,13 @@ In de directory met je Dockerfile, voer het volgende commando uit om het image t
 
 Dit commando vertelt Docker om de instructies in de Dockerfile te volgen en het image te taggen als mijn-eerste-image.
 
-# 6. Controleer of het image is aangemaakt
+## # 6. Controleer of het image is aangemaakt
 
 Na het bouwen kun je de beschikbare Docker-images controleren met:
 
 `docker images`
 
-# 7. Voer een container uit op basis van het image
+## # 7. Voer een container uit op basis van het image
 
 Start een container op basis van het nieuw aangemaakte image:
 
@@ -59,11 +60,11 @@ Start een container op basis van het nieuw aangemaakte image:
 
 De -it optie zorgt ervoor dat je een interactieve terminal krijgt in de container.
 
-# 8. Optimaliseren en aanpassen
+## # 8. Optimaliseren en aanpassen
 
 Pas je Dockerfile aan om het image te optimaliseren en aan te passen aan je specifieke behoeften. Je kunt bijvoorbeeld ongebruikte packages verwijderen, kleinere basisimages kiezen, enz.
 
-# 9. Opslaan of delen van het Docker-image (optioneel)
+## # 9. Opslaan of delen van het Docker-image (optioneel)
 
 Je kunt het image opslaan of delen via Docker Hub, of een andere container registry door het image te taggen en te pushen:
 
